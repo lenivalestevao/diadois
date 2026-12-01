@@ -1,0 +1,14 @@
+{
+  "name": "diadois",
+  "displayName": "Dia Dois",
+  "version": "0.1.0",
+  "description": "For projects that already exist: evidence-based scan and health score, README, ARCHITECTURE, TASKS and CLAUDE.md written from the real code, drift sync, backlog, next task and onboarding tour. pt-BR and English.",
+  "author": {
+    "name": "Leni Junior",
+    "url": "https://github.com/lenivalestevao"
+  },
+  "homepage": "https://github.com/lenivalestevao/diadois",
+  "repository": "https://github.com/lenivalestevao/diadois",
+  "license": "MIT",
+  "keywords": ["documentation", "claude-md", "legacy-code", "onboarding", "code-health", "architecture", "task-planning", "pt-br"]
+}
