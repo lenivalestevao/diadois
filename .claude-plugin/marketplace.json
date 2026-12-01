@@ -1,0 +1,14 @@
+{
+  "name": "diadois",
+  "description": "Dia Dois: understand, document and improve a project that already exists.",
+  "owner": {
+    "name": "Leni Junior"
+  },
+  "plugins": [
+    {
+      "name": "diadois",
+      "source": "./",
+      "description": "Scan, health score, docs from real code, sync, backlog, next task and onboarding tour. pt-BR and English."
+    }
+  ]
+}
